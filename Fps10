@@ -1,0 +1,8 @@
+local targetFPS = 10
+while task.wait(2) do
+    if setfpscap then
+        setfpscap(targetFPS)
+    elseif setfpscap2 then
+        setfpscap2(targetFPS)
+    end
+end
